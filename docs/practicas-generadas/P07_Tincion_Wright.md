@@ -250,98 +250,133 @@ En una preparación correctamente teñida con Wright se espera observar:
 ## 10. Evidencias visuales
 
 Las imágenes deben corresponder a fotografías propias autorizadas o a material docente identificado.
-
 ### Imagen 1 — Materiales y equipos
 
-- **Archivo:** `../assets/P07/P07_01_materiales.jpg`
-- **Texto alternativo:** Materiales y equipos necesarios para realizar la tinción de Wright.
-- **Pie de foto:** Material utilizado para llevar a cabo la práctica de tinción de Wright.
-- **Imagen del alumnado:** [Insertar fotografía autorizada o indicar que no se dispone de ella].
+![Materiales y equipos necesarios para realizar la tinción de Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_01_materiales.jpg)
+
+*Material utilizado para llevar a cabo la práctica de tinción de Wright.*
+
+Imagen del alumno: [Insertar fotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 2 — Extensión sanguínea previa a la tinción
 
-- **Archivo:** `../assets/P07/P07_02_extension_previa.jpg`
-- **Texto alternativo:** Extensión sanguínea seca antes de aplicar la tinción.
-- **Pie de foto:** Preparación de la extensión sanguínea antes del proceso de tinción.
-- **Imagen del alumnado:** [Insertar fotografía autorizada o indicar que no se dispone de ella].
+![Extensión sanguínea seca antes de aplicar la tinción](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_02_extension_previa.jpg)
+
+*Preparación de la extensión sanguínea antes del proceso de tinción.*
+
+Imagen del alumno: [Insertar fotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 3 — Primera fase de tinción con Wright
 
-- **Archivo:** `../assets/P07/P07_03_primera_fase.jpg`
-- **Texto alternativo:** Extensión sanguínea cubierta con colorante de Wright.
-- **Pie de foto:** Primera fase del procedimiento de tinción.
-- **Imagen del alumnado:** [Insertar fotografía autorizada o indicar que no se dispone de ella].
+![Extensión sanguínea cubierta con colorante de Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_03_primera_fase.jpg)
+
+*Primera fase del procedimiento de tinción.*
+
+Imagen del alumno: [Insertar fotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 4 — Aplicación de la mezcla de colorante y tampón
 
-- **Archivo:** `../assets/P07/P07_04_mezcla_colorante_tampon.jpg`
-- **Texto alternativo:** Aplicación de la mezcla de colorante de Wright y tampón.
-- **Pie de foto:** Aplicación de la mezcla siguiendo las instrucciones del fabricante.
-- **Imagen del alumnado:** [Insertar fotografía autorizada o indicar que no se dispone de ella].
+![Aplicación de la mezcla de colorante de Wright y tampón](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_04_mezcla_colorante_tampon.jpg)
+
+*Aplicación de la mezcla siguiendo las instrucciones del fabricante.*
+
+Imagen del alumno: [Insertar fotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 5 — Extensión final teñida
 
-- **Archivo:** `../assets/P07/P07_05_extension_tenida.jpg`
-- **Texto alternativo:** Extensión sanguínea después de completar la tinción de Wright.
-- **Pie de foto:** Aspecto general de la extensión sanguínea una vez finalizado el procedimiento.
-- **Imagen del alumnado:** [Insertar fotografía autorizada o indicar que no se dispone de ella].
+![Extensión sanguínea después de completar la tinción de Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_05_extension_tenida.jpg)
+
+*Aspecto general de la extensión sanguínea una vez finalizado el procedimiento.*
+
+Imagen del alumno: [Insertar fotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 6 — Eritrocito
 
-- **Archivo:** `../assets/P07/P07_06_eritrocito.jpg`
-- **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de un eritrocito.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Eritrocito observado en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_06_eritrocito.jpg)
+
+*Observación microscópica de un eritrocito.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 7 — Neutrófilo
 
-- **Archivo:** `../assets/P07/P07_07_neutrofilo.jpg`
-- **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de un neutrófilo, prestando atención a su núcleo y granulación.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Neutrófilo observado en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_07_neutrofilo.jpg)
+
+*Observación microscópica de un neutrófilo, prestando atención a su núcleo y granulación.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 8 — Eosinófilo
 
-- **Archivo:** `../assets/P07/P07_08_eosinofilo.jpg`
-- **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de un eosinófilo y sus gránulos característicos.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Eosinófilo observado en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_08_eosinofilo.jpg)
+
+*Observación microscópica de un eosinófilo y sus gránulos característicos.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 9 — Basófilo
 
-- **Archivo:** `../assets/P07/P07_09_basofilo.jpg`
-- **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de un basófilo y sus gránulos.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Basófilo observado en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_09_basofilo.jpg)
+
+*Observación microscópica de un basófilo y sus gránulos.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 10 — Monocito
 
-- **Archivo:** `../assets/P07/P07_10_monocito.jpg`
-- **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de un monocito, atendiendo a su morfología.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Monocito observado en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/PAMA/assets/P07/P07_10_monocito.jpg)
+
+*Observación microscópica de un monocito, atendiendo a su morfología.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 11 — Linfocito
 
-- **Archivo:** `../assets/P07/P07_11_linfocito.jpg`
-- **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de un linfocito.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Linfocito observado en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_11_linfocito.jpg)
+
+*Observación microscópica de un linfocito.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 12 — Plaqueta
 
-- **Archivo:** `../assets/P07/P07_12_plaqueta.jpg`
-- **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** Observación microscópica de una plaqueta.
-- **Imagen del alumnado:** [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+![Plaqueta observada en una extensión sanguínea teñida con Wright](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_12_plaqueta.jpg)
+
+*Observación microscópica de una plaqueta.*
+
+Imagen del alumno: [Insertar microfotografía autorizada o indicar que no se dispone de ella].
+
+---
 
 ### Imagen 13 — Gestión de residuos de colorantes
 
-- **Archivo:** `../assets/P07/P07_13_gestion_residuos.jpg`
-- **Texto alternativo:** Recipientes para la correcta segregación de residuos de colorantes.
-- **Pie de foto:** Gestión de los residuos generados durante la práctica siguiendo las normas del laboratorio.
-- **Imagen del alumnado:** [Insertar fotografía autorizada o indicar que no se dispone de ella].
+![Recipientes para la correcta segregación de residuos de colorantes](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/RAMA/assets/P07/P07_13_gestion_residuos.jpg)
 
+*Gestión de los residuos generados durante la práctica siguiendo las normas del laboratorio.*
+
+Imagen del alumno: [Insertar fotografía autorizada o indicar que no se dispone de ella].
 
 ## 11. Incidencias, errores y medidas correctoras
 
