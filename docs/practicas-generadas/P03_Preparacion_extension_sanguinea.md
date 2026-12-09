@@ -150,46 +150,61 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 1 — Materiales y preparación inicial
 
-- **Archivo previsto:** `../assets/P03/P03_01_preparacion.jpg`
-- **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+![Documenta los materiales y la preparación inicial de la actividad asignada](../assets/P03/P03_01_preparacion.jpg)
 
-*Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
+*Materiales y preparación inicial de la actividad de preparación de extensión sanguínea. Se documenta el material utilizado y las condiciones iniciales de la práctica.*
+
+**Imagen del alumno:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+
+**Figura 1.** ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.
+
+---
 
 ### Imagen 2 — Portaobjetos correctamente rotulado
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_02_identificacion.jpg`
-- **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+![Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de agregar sangre](../assets/P03/P03_02_identificacion.jpg)
 
-*Figura 2. Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.*
+*Identificación del portaobjetos antes de comenzar la preparación de la extensión sanguínea.*
+
+**Imagen del alumno:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+
+**Figura 2.** Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.
+
+---
 
 ### Imagen 3 — Gota de sangre en el portaobjetos
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_03_gota_porta.jpg`
-- **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+![Vista superior de una pequeña gota de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor](../assets/P03/P03_03_gota_porta.jpg)
 
-*Figura 3. Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.*
+*Colocación de una pequeña gota de sangre sobre el portaobjetos, antes de realizar la extensión.*
+
+**Imagen del alumno:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+
+**Figura 3.** Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.
+
+---
 
 ### Imagen 4 — Colocación y angulación del extensor
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_04_angulacion_extensor.jpg`
-- **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+![Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base](../assets/P03/P03_04_angulacion_extensor.jpg)
 
-*Figura 4. Observa cómo se apoya el borde del extensor sobre la gota con un ángulo de 30–45°.*
+*Colocación del portaobjetos extensor con una inclinación aproximada de 30–45° para distribuir la gota de sangre.*
+
+**Imagen del alumno:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+
+**Figura 4.** Observa cómo se apoya el borde del extensor sobre la gota con un ángulo de 30–45°.
+
+---
 
 ### Imagen 5 — Extensión final obtenida
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_05_extension_final.jpg`
-- **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+![Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma](../assets/P03/P03_05_extension_final.jpg)
+
+*Resultado final de la preparación de la extensión sanguínea, mostrando su forma de cuña y el borde de pluma.*
+
+**Imagen del alumno:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+
+**Figura 5.** Valora la calidad de la extensión obtenida, su distribución, uniformidad y borde de pluma.
 
 *Figura 5. Describe la extensión real obtenida y documenta sus características y defectos.*
 
