@@ -226,9 +226,9 @@ No se requieren cálculos matemáticos complejos para esta práctica. Se deben r
 **Configuración de equipos:**
 
 - Microscopio óptico.
-- Objetivos utilizados: [Completar según la observación real].
+- Objetivos utilizados: 4x para enfocar, 10x , 40x y 100x
 - Aumento: [Indicar si se conoce].
-- Aceite de inmersión: [Sí / No / No aplica].
+- Aceite de inmersión: Sí.
 - Tiempo de tinción: [Según instrucciones del fabricante].
 - pH y dilución: [Según instrucciones del fabricante].
 
