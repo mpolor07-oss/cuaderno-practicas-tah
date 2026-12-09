@@ -156,55 +156,85 @@ La fórmula solo es válida cuando coinciden la dilución, la retícula y la pro
 
 ## 10. Evidencias visuales `[ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]`
 
-### Imagen 1 — Materiales y preparación inicial
-* **Archivo previsto:** `../assets/P08/P08_01_preparacion.jpg`
-* **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
-* **Pie de foto:** Preparación teórica del puesto de trabajo (cámara Improved Neubauer, cubreobjetos calibrado, micropipetas, tubos y diluyente). Modalidad documental; sin muestra biológica ni etiquetas identificativas.
-* **Imagen del alumnado:** No aplica (práctica realizada en modalidad documental sin acceso a laboratorio húmedo ni captura fotográfica autorizada).
 
-### Imagen 2 — Preparación de la dilución
-* **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
-* **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
-* **Pie de foto:** Esquema procedimental de dilución 1:200 (2,5 µL de sangre + 497,5 µL de diluyente isotónico hasta 0,5 mL finales). Modalidad documental; sin muestra biológica.
-* **Imagen del alumnado:** No aplica (modalidad documental; no se realizó dilución húmeda ni se dispone de imagen propia autorizada).
+## Imagen 1 — Materiales y preparación inicial
 
-### Imagen 3 — Carga de la cámara
-* **Archivo previsto:** `../assets/P08/P08_03_carga_camara.jpg`
-* **Texto alternativo:** Carga por capilaridad de la cámara Improved Neubauer con la dilución preparada.
-* **Pie de foto:** Verificación documental del llenado por capilaridad en ambos retículos de la cámara Improved Neubauer sin burbujas ni rebose hacia los canales laterales. Modalidad documental.
-* **Imagen del alumnado:** No aplica (modalidad documental; no se ejecutó carga física de cámara).
+[![Materiales preparados para realizar el recuento manual de hematíes](../assets/P08/P08_01_preparacion.jpg)](../assets/P08/P08_01_preparacion.jpg)
 
-### Imagen 4 — Cuadrante 1
-* **Archivo previsto:** `../assets/P08/P08_04_cuadrante_1.jpg`
-* **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 1 en el lado seleccionado de la cámara.
-* **Pie de foto:** Cuadrante eritrocitario 1 (esquina superior izquierda del retículo central), correspondiente al mismo lado de la cámara que las imágenes 5–8. Modalidad documental; aumento teórico de lectura: objetivo 40x.
-* **Imagen del alumnado:** No aplica (no se dispone de microfotografía propia ni imagen de dataset autorizada para esta evidencia).
+**Pie de foto:** Preparación teórica del puesto de trabajo (cámara Improved Neubauer, cubreobjetos calibrado, micropipetas, tubos y diluyente). Modalidad documental; sin muestra biológica ni etiquetas identificativas.
 
-### Imagen 5 — Cuadrante 2
-* **Archivo previsto:** `../assets/P08/P08_05_cuadrante_2.jpg`
-* **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
-* **Pie de foto:** Cuadrante eritrocitario 2 (esquina superior derecha del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
-* **Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
-
-### Imagen 6 — Cuadrante 3
-* **Archivo previsto:** `../assets/P08/P08_06_cuadrante_3.jpg`
-* **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
-* **Pie de foto:** Cuadrante eritrocitario 3 (esquina inferior izquierda del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
-* **Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
-
-### Imagen 7 — Cuadrante 4
-* **Archivo previsto:** `../assets/P08/P08_07_cuadrante_4.jpg`
-* **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
-* **Pie de foto:** Cuadrante eritrocitario 4 (esquina inferior derecha del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
-* **Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
-
-### Imagen 8 — Cuadrante 5
-* **Archivo previsto:** `../assets/P08/P08_08_cuadrante_5.jpg`
-* **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 5 en el lado seleccionado de la cámara.
-* **Pie de foto:** Cuadrante eritrocitario 5 (cuadrado mediano central del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
-* **Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
+**Imagen del alumnado:** No aplica (práctica realizada en modalidad documental sin acceso a laboratorio húmedo ni captura fotográfica autorizada).
 
 ---
+
+## Imagen 2 — Preparación de la dilución
+
+[![Preparación de 0,5 mL de sangre diluida para el recuento de hematíes](../assets/P08/P08_02_dilucion.jpg)](../assets/P08/P08_02_dilucion.jpg)
+
+**Pie de foto:** Esquema procedimental de dilución 1:200 (2,5 µL de sangre + 497,5 µL de diluyente isotónico hasta 0,5 mL finales). Modalidad documental; sin muestra biológica.
+
+**Imagen del alumnado:** No aplica (modalidad documental; no se realizó dilución húmeda ni se dispone de imagen propia autorizada).
+
+---
+
+## Imagen 3 — Carga de la cámara
+
+[![Carga por capilaridad de la cámara Improved Neubauer](../assets/P08/P08_03_carga_camara.jpg)](../assets/P08/P08_03_carga_camara.jpg)
+
+**Pie de foto:** Verificación documental del llenado por capilaridad en ambos retículos de la cámara Improved Neubauer sin burbujas ni rebose hacia los canales laterales. Modalidad documental.
+
+**Imagen del alumnado:** No aplica (modalidad documental; no se ejecutó carga física de cámara).
+
+---
+
+## Imagen 4 — Cuadrante 1
+
+[![Microfotografía individual del cuadrante eritrocitario 1](../assets/P08/P08_04_cuadrante_1.jpg)](../assets/P08/P08_04_cuadrante_1.jpg)
+
+**Pie de foto:** Cuadrante eritrocitario 1 (esquina superior izquierda del retículo central), correspondiente al mismo lado de la cámara que las imágenes 5–8. Modalidad documental; aumento teórico de lectura: objetivo 40x.
+
+**Imagen del alumnado:** No aplica (no se dispone de microfotografía propia ni imagen de dataset autorizada para esta evidencia).
+
+---
+
+## Imagen 5 — Cuadrante 2
+
+[![Microfotografía individual del cuadrante eritrocitario 2](../assets/P08/P08_05_cuadrante_2.jpg)](../assets/P08/P08_05_cuadrante_2.jpg)
+
+**Pie de foto:** Cuadrante eritrocitario 2 (esquina superior derecha del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
+
+**Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
+
+---
+
+## Imagen 6 — Cuadrante 3
+
+[![Microfotografía individual del cuadrante eritrocitario 3](../assets/P08/P08_06_cuadrante_3.jpg)](../assets/P08/P08_06_cuadrante_3.jpg)
+
+**Pie de foto:** Cuadrante eritrocitario 3 (esquina inferior izquierda del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
+
+**Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
+
+---
+
+## Imagen 7 — Cuadrante 4
+
+[![Microfotografía individual del cuadrante eritrocitario 4](../assets/P08/P08_07_cuadrante_4.jpg)](../assets/P08/P08_07_cuadrante_4.jpg)
+
+**Pie de foto:** Cuadrante eritrocitario 4 (esquina inferior derecha del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
+
+**Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
+
+---
+
+## Imagen 8 — Cuadrante 5
+
+[![Microfotografía individual del cuadrante eritrocitario 5](../assets/P08/P08_08_cuadrante_5.jpg)](../assets/P08/P08_08_cuadrante_5.jpg)
+
+**Pie de foto:** Cuadrante eritrocitario 5 (cuadrado mediano central del retículo central), mismo lado de cámara que la imagen 4. Modalidad documental; aumento teórico: objetivo 40x.
+
+**Imagen del alumnado:** No aplica (sin microfotografía disponible en modalidad documental).
+
 
 ## 11. Incidencias, errores y medidas correctoras `[ALUMNADO · RELLENABLE · DURANTE]`
 
